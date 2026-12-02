@@ -1,6 +1,6 @@
 # Bridging Cybersecurity Taxonomies: CAPEC-Mediated Representation Learning for CWE–ATT&CK Retrieval
 
-Research artifacts accompanying our ICSS 2026 paper, including datasets, evaluation benchmarks, and fine-tuned retrieval models.
+Research artifacts accompanying the paper, including datasets, evaluation benchmarks, and fine-tuned retrieval models.
 
 **Authors:** Shamim Ehsan, Aaron Zambran, Elizabeth Martin, Alejandra De La Pena, Thinley Jurmi, Angel Coronel, Salamah Salamah, M. Shahriar Hossain, and Monika Akbar  
 **Affiliation:** The University of Texas at El Paso
