@@ -2,7 +2,7 @@
 
 Research artifacts accompanying the paper, including datasets, evaluation benchmarks, and fine-tuned retrieval models.
 
-**Authors:** Shamim Ehsan, Aaron Zambran, Elizabeth Martin, Alejandra De La Pena, Thinley Jurmi, Angel Coronel, Salamah Salamah, M. Shahriar Hossain, and Monika Akbar  
+**Authors:** Shamim Ehsan, Aaron Zambran, Elizabeth Martin, Alejandra De La Pena, Thinley Jurmi, Angel Coronel, Consuelo Ramirez, Salamah Salamah, M. Shahriar Hossain, and Monika Akbar  
 **Affiliation:** The University of Texas at El Paso
 
 [Paper (PDF)](https://github.com/shm0007/bridging-cwe-attack/blob/main/Bridging%20Cybersecurity%20Taxonomies%20CAPEC-Mediated%20Representation%20Learning%20for%20CWE%E2%80%93ATT%26CK%20Retrieval.pdf) | [Hugging Face Dataset](https://huggingface.co/datasets/ehsan0007/cwe-attack-retrieval-benchmark) | [Released Models](#released-models) | [Hugging Face Dataset](https://huggingface.co/datasets/ehsan0007/cwe-attack-retrieval-benchmark) | [Released Models](#released-models)
